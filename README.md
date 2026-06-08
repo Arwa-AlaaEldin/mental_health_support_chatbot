@@ -1,4 +1,4 @@
-# 🧠 Mental Health Support Chatbot — NLP Final Task 2026
+# 🧠 Mental Health Support Chatbot
 
 A **RAG-based multilingual mental health support chatbot** built with FastAPI.  
 Every user message passes through four NLP modules before a response is returned.
